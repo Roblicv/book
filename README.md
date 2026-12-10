@@ -9,12 +9,14 @@ Libro en formato web. Todos los archivos van juntos en la raíz del repositorio.
 | `capitulo-2.html` | Capítulo II: La divergencia de Lorenz |
 | `capitulo-3.html` | Capítulo III: La lección de Feynman |
 | `capitulo-4.html` | Capítulo IV: La conjetura del piano |
+| `capitulo-5.html` | Capítulo V: El principio de correspondencia |
 | `styles.css` | Diseño compartido por todo el libro |
 | `libro.js` | Comportamiento compartido (notas, etiquetas de quién habla, tamaño de texto) |
 | `capitulo-1.js` | Recuadros K y Fe, contador hacia el Nobel |
 | `capitulo-2.js`, `capitulo-2.css` | Línea temporal con decisiones en espiral |
 | `capitulo-3.js`, `capitulo-3.css` | Diagrama de Feynman, un intercambio por día |
 | `capitulo-4.js`, `capitulo-4.css` | Piano que suena y mazo de cartas |
+| `capitulo-5.js`, `capitulo-5.css` | Dos imanes con los motivos de El beso que se atraen |
 | `indice.js`, `indice.css` | Índice: dedicatoria en sobre, entrada animada, capítulos bloqueados, música y gotas de luz sincronizadas con la partitura |
 | `variaciones.mp3` | Variaciones de los dos cuerpos, música de la portada (solo suena en el índice) |
 
