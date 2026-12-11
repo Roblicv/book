@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Capítulo VI: El sabor del neutrino.">
+<title>El sabor del neutrino</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="styles.css?v=VER">
+<link rel="stylesheet" href="capitulo-6.css?v=VER">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+
+<nav class="crumb" aria-label="Libro"><a href="index.html">El problema de los dos cuerpos</a></nav>
+
+<header class="opener">
+  <p class="eyebrow">Capítulo</p>
+  <div class="numeral" aria-hidden="true">VI</div>
+  <h1>El sabor del neutrino<sup class="fn"><a href="#nota-1" id="ref-1">1</a></sup></h1>
+  <p class="date">19 de noviembre de 2026</p>
+  <figure class="neutrinos">
+    <div class="nu-stage" id="nu" role="img" aria-label="Una persona de pie, dibujada con líneas, atravesada por neutrinos que cambian de color mientras viajan. Toca el corazón para que lata más rápido.">
+      <svg class="nu-person" viewBox="0 0 360 220" aria-hidden="true">
+        <g class="p-line">
+          <ellipse cx="180" cy="38" rx="20" ry="22"/>
+          <path d="M163 66 C158 66 154 70 154 76 L154 136 C154 139 156 141 159 141 L201 141 C204 141 206 139 206 136 L206 76 C206 70 202 66 197 66 Z"/>
+          <path d="M150 70 C141 70 135 76 134 86 L132 124 C132 132 136 136 141 136 C146 136 149 132 149 126 L150 96"/>
+          <path d="M210 70 C219 70 225 76 226 86 L228 124 C228 132 224 136 219 136 C214 136 211 132 211 126 L210 96"/>
+          <path d="M158 147 L158 190 C158 194 161 196 165 196 L171 196 C175 196 177 194 177 190 L178 163 C178 159 182 159 182 163 L183 190 C183 194 185 196 189 196 L195 196 C199 196 202 194 202 190 L202 147 Z"/>
+          <path d="M151 205 C151 199 158 196 167 196 C175 196 179 199 179 203 C179 207 173 209 165 209 C157 209 151 208 151 205 Z"/>
+          <path d="M209 205 C209 199 202 196 193 196 C185 196 181 199 181 203 C181 207 187 209 195 209 C203 209 209 208 209 205 Z"/>
+        </g>
+        <path class="p-heart" id="nu-heart" d="M180 113 C174 108 168 104 168 98 C168 94 171 91 174.5 91 C177 91 179 92.5 180 95 C181 92.5 183 91 185.5 91 C189 91 192 94 192 98 C192 104 186 108 180 113 Z"/>
+      </svg>
+      <canvas class="nu-canvas" aria-hidden="true"></canvas>
+    </div>
+    <figcaption><span id="nu-cap">Neutrinos que te han atravesado desde que abriste esta página: 0</span><sup class="fn"><a href="#nota-2" id="ref-2">2</a></sup></figcaption>
+  </figure>
+</header>
+
+<main class="book" lang="es" id="capitulo">
+<p class="lead">En 2015, Takaaki Kajita compartió con Arthur B. McDonald el Premio Nobel de Física por el descubrimiento de las oscilaciones de los neutrinos.<sup class="fn"><a href="#nota-3" id="ref-3">3</a></sup> Un neutrino puede cambiar de sabor, y en física de partículas se reconocen tres: electrónico, muónico y tauónico.<sup class="fn"><a href="#nota-4" id="ref-4">4</a></sup></p>
+<p>La elección de la palabra resulta bastante curiosa, especialmente si se considera que ninguno de los tres tiene un gusto que alguien haya tenido la oportunidad de describir.</p>
+<p>Karen, por su parte, me había hablado unas tres veces de un restaurante uruguayo que quedaba a tres cuadras de su casa.</p>
+<p>A seis, en realidad.</p>
+<p>Por fortuna, para hacer la reserva solo necesitaba recordar el nombre.</p>
+<p>Fiero.</p>
+<p>Por aquellos días había dos palabras que me rondaban la cabeza.</p>
+<p>Novia y cena.</p>
+<p>La cena tenía a su favor que Karen ya había manifestado cierto interés en el establecimiento. Sobre la posibilidad de ser mi novia, en cambio, me parecía metodológicamente imprudente sacar conclusiones a partir de tres menciones favorables a la carne uruguaya.</p>
+<p>Tendría que preguntárselo.</p>
+<p>Y yo quería preguntárselo. Lo que me hacía dudar era que llevábamos relativamente poco tiempo conociéndonos. Todavía había muchas cosas de Karen que yo ignoraba y, si pretendía tomar en serio lo que significaba ser su novio, me parecía razonable tenerlo en cuenta.</p>
+<p>Pero ¿cuánto necesitaba conocerla para saber que quería seguir conociéndola de esa manera?</p>
+<p>Ahí empezaba a complicarse mi razonamiento.</p>
+<p>Podía recordar el nombre del restaurante, reservar una mesa y llevarla a cenar. Con la distancia había tenido un pequeño inconveniente, pero las tres cuadras adicionales difícilmente iban a modificar mis intenciones.</p>
+<p>Lo que me costaba era decirle que, en el tiempo que llevábamos juntos, había llegado a quererla lo suficiente como para que me hiciera ilusión llamarla mi novia.</p>
+<p>Incluso me hacía ilusión algo en lo que, por estar tan ocupado pensando en cómo formular la pregunta, apenas me había detenido.</p>
+<p>Que ella pudiera llamarme su novio.</p>
+<p>El jueves 19 de noviembre reservé una mesa en Fiero. La reservé para el día siguiente.</p>
+<p>El día siguiente era un viernes.</p>
+<p>Hasta ahí llegaba el plan.</p>
+
+<div class="brk" role="separator"></div>
+
+<p>Unos días antes, Karen había terminado en un asado improvisado con mi familia. Recuerdo que era un lunes festivo<sup class="fn"><a href="#nota-5" id="ref-5">5</a></sup> y que tomamos hasta tarde. Empezamos en la casa y, en algún momento, nos fuimos a seguir tomando en una tienda de barrio.</p>
+<p>Si me hubieran encargado organizar una ocasión para que Karen conociera mejor a mi familia, probablemente habría pensado bastante en el lugar, en quiénes iban a estar y en cuánto tiempo sería prudente quedarnos.</p>
+<p>Me habría resultado difícil anticipar la tienda.</p>
+<p>Y, sin embargo, conservo de aquel rato una tranquilidad que dudo que hubiera conseguido de haber estado pendiente de todos esos detalles. Mi familia tuvo tiempo de conversar con ella. Yo pude verla compartir con personas que llevaban toda mi vida conociéndome y que apenas comenzaban a conocerla a ella.</p>
+<p>La adoraron.</p>
+<p>Por mi parte, tuve la impresión de que Karen también se llevó una buena imagen de ellos. Esa parte tendría que contarla ella. Lo que sí puedo decir es que, entre un asado en la casa y unos tragos en una tienda de barrio, había conocido una versión bastante fidedigna de mi familia.</p>
+<p>Por esos mismos días se estrenó <i>Grand Theft Auto VI</i>.<sup class="fn"><a href="#nota-6" id="ref-6">6</a></sup></p>
+<p>Es posible que Karen recuerde este acontecimiento con cierta precisión, considerando la cantidad de veces que le hablé al respecto.</p>
+<p>Fui varias veces a casa de Sebastián, mi sobrino, a jugar. Entre tanto, Karen me preguntaba por mis perros y yo le enviaba fotografías para que pudiera ver cómo estaban. A juzgar por los asuntos que atendíamos, cada uno tenía bastante claras sus prioridades.</p>
+<p>Alrededor del diecinueve empezó a darle gripa. Le envié unas Franuis, unas Pringles y un jugo de naranja.</p>
+<p>La selección obedecía a una aspiración bastante modesta. Quería que, a pesar de sentirse mal, tuviera algo que le diera gusto comer. Y quería que supiera que, incluso en una semana en la que acababa de salir <i>Grand Theft Auto VI</i>, yo seguía pensando en ella.</p>
+<p>Lo segundo, dadas las circunstancias, me parecía una declaración de afecto considerable.</p>
+
+<div class="brk" role="separator"></div>
+
+<p>El viernes 20 de noviembre, durante la cena en Fiero, Karen me contó de su tesis.</p>
+<p>Me habló de las personas que habían participado y de los profesores que habían tenido ocasión de leerla. Parte de su trabajo había llegado incluso a manos de un profesor japonés, que también estaba entre quienes revisaban la tesis.</p>
+<p>Me interesaba escucharla hablar de todo aquello. Yo apenas comenzaba a conocerla y ya había un señor en Japón que había leído una parte de su vida de la que yo venía a enterarme durante la cena.</p>
+<p>Era curioso. La noche anterior, todo lo que todavía ignoraba de Karen me había parecido una razón bastante sensata para esperar.</p>
+<p>Sentado con ella en Fiero, escuchándola contarme hasta dónde había llegado algo que ella había escrito, empecé a encontrarle un inconveniente a mi razonamiento.</p>
+<p>Precisamente porque quería seguir descubriendo esas cosas de su vida, quería ser su novio.</p>
+<p>No sabría ubicar la pregunta entre un plato y otro. Tampoco recuerdo las palabras exactas, y sería una lástima que por querer escribir una frase memorable terminara sustituyendo la que de verdad le dije.</p>
+<p>En algún punto de la cena le dije a Karen que quería que fuera mi novia.</p>
+<p>Esa noche volvimos felices a casa.</p>
+<p>Novios.</p>
+<p>Me hacía particular ilusión que hubiera ocurrido en noviembre. Faltaban cinco días para mi cumpleaños, y la idea de cumplir años siendo su novio era una de esas pequeñas ventajas de haberme decidido que, hasta esa noche, jamás se me había ocurrido considerar.</p>
+<p>La carne, por otra parte, me cayó pesadísima.</p>
+<p>Nunca me había caído tan pesada una carne, si soy honesto. Supongo que las carnes finas no son mi fuerte.</p>
+<p>En cuanto a la compañía, habría vuelto al día siguiente.</p>
+
+<div class="brk" role="separator"></div>
+
+<p>Ese viernes también fuimos a Teatrón.<sup class="fn"><a href="#nota-7" id="ref-7">7</a></sup> Por un momento situé el baile el sábado, quizá porque recuerdo ambas cosas tan cerca que me cuesta trabajo atribuirle a un solo viernes toda la actividad que aparentemente estuvimos dispuestos a concederle.</p>
+<p>Pero fue el viernes.</p>
+<p>Bailamos mucho y muy rico. De toda aquella noche hay algo que todavía me causa cierta gracia al escribir. Apenas unas horas antes había estado preguntándome si nos conocíamos lo suficiente para ser novios. Bailando con ella, la cuestión perdió buena parte de su urgencia intelectual.</p>
+<p>El sábado Karen estaba tranquila, bohemia. Yo fui a jugar con mis amigos y les di a probar un licor de la tierra de ella. Fue una tarde divertida. Karen empezaba a aparecer incluso en conversaciones para las que bastaba con explicar de dónde venía lo que estábamos tomando.</p>
+<p>El 22 era el cumpleaños de su mamá. Karen había decidido escribirle un libro.</p>
+<p>Debo reconocer que, para alguien que estaba escribiendo un libro destinado a una persona que quería, el procedimiento me resultaba sospechosamente familiar.</p>
+<p>Decidí tomarlo como un reconocimiento tácito a la calidad de la idea.</p>
+<p>Ese día Karen se fue a un cumpleaños. Durante aquella semana hubo ratos con mis amigos, celebraciones a las que ella quería ir y planes que hacíamos juntos. Podíamos contarnos dónde habíamos estado, qué habíamos hecho o qué nos había dado risa. Apreciaba esa libertad. Me interesaba conocer el día de Karen incluso cuando yo no había formado parte de él.</p>
+<p>En algún momento mi mamá se cayó por las escaleras. Karen quiso venir a acompañarme. Yo, por una secuencia de decisiones que quizá requeriría un capítulo adicional para resultar comprensible, terminé haciendo un sticker de mi mamá.</p>
+<p>De ese episodio conservo ambas cosas.</p>
+<p>El sticker.</p>
+<p>Y que Karen hubiera querido venir.</p>
+
+<div class="brk" role="separator"></div>
+
+<p>Karen se quedó conmigo aproximadamente del 22 al 29 de noviembre. En mitad de esa semana cayó mi cumpleaños.</p>
+<p>El miércoles 25.</p>
+<p>Siempre he tenido cierta disposición a convertir esa fecha en una revisión bastante extensa de mi existencia. Pienso de dónde vengo, hacia dónde voy y quiénes son las personas que me acompañan. Luego, por si quedara algún asunto sin examinar, suelo pensar en todo lo demás.</p>
+<p>Es una actividad a la que le tengo cariño. También es una actividad que puedo realizar completamente solo.</p>
+<p>El año anterior, por primera vez en mi vida, mi cumpleaños pasó sin una sola celebración. No recibí ningún regalo. Tampoco hubo una cena unos días antes ni una reunión el fin de semana siguiente.</p>
+<p>Aquel año, sencillamente, no hubo nada.</p>
+<p>Esta vez, Karen llevaba días preguntándome qué quería.</p>
+<p>Entre las posibles respuestas había algo que yo deseaba y que era muy costoso. El precio habría debido bastar para que descartara la idea inmediatamente.</p>
+<p>Debo admitir que por un segundo la consideré.</p>
+<p>Hay cierta información sobre aquel regalo que prefiero reservarme por ahora. La duración de mi muy breve falta de prudencia, en cambio, queda debidamente consignada.</p>
+<p>Quizá por eso recuerdo con tanta claridad la mañana del veinticinco. Karen se había levantado temprano para consentirme, para que estuviera tranquilo y pudiera disfrutar de mi cumpleaños ese mismo día.</p>
+<p>Llevábamos cinco días de novios.</p>
+<p>Nunca he tenido razones particularmente sólidas para atribuirle al destino conocimientos de contabilidad. Pero debo admitir que, si pretendía compensarme por el cumpleaños anterior, aquel año se tomó la libertad de redondear considerablemente a mi favor.</p>
+<p>Y el detalle que más me cuesta explicarle a Karen es también el más sencillo. Yo estaba acostumbrado a dedicar ese día a pensar en las personas que me acompañaban en la vida.</p>
+<p>Esa mañana, una de ellas se había levantado temprano pensando en mí.</p>
+
+<div class="brk" role="separator"></div>
+
+<p>El sábado 28 tuvimos una fiesta. La disfrutamos muchísimo. También hubo cosas que molestaron a Karen y que nos costó bastante conversar.</p>
+<p>Ambas afirmaciones pertenecen a mi recuerdo de esa noche. Sería extraño borrar todo lo que disfrutamos porque hubo un desacuerdo. También sería bastante cómodo recordar únicamente la fiesta.</p>
+<p>Al terminar aquella estancia de casi una semana hubo una pelea y Karen se fue. Recuerdo mejor cómo viví su partida que el orden exacto en que se sucedieron las conversaciones.</p>
+<p>Desde mi perspectiva, el conflicto tenía poco sentido. Yo sentía que no había hecho nada malo, y esa convicción ocupó una parte considerable de lo que al principio fui capaz de entender.</p>
+<p>Pero conocía mi intención por una razón muy sencilla.</p>
+<p>Era la mía.</p>
+<p>Lo que Karen había vivido tenía que escuchárselo a ella. Podía seguir pensando que mi conducta había sido razonable y, al mismo tiempo, tomar en serio que algo la hubiera molestado. También quería poder explicarle por qué ciertas libertades eran importantes para mí. Las dos cosas se volvían considerablemente más difíciles cuando alguno intentaba responder antes de que el otro hubiera conseguido explicarse.</p>
+<p>A mí, por lo menos, me importaba que ella pudiera hacerlo. Y me importaba tener esa misma posibilidad con ella.</p>
+<p>Sobre lo que pasó en la fiesta sí conservo una convicción: aunque fue complejo, pudimos resolverlo de una forma que me pareció bastante efectiva. No se me ocurre una razón para adjudicarnos retrospectivamente una conversación impecable. Éramos dos personas intentando entenderse en uno de sus primeros desacuerdos.</p>
+<p>Habíamos sabido decirnos que queríamos estar juntos durante una cena.</p>
+<p>También teníamos que aprender a decírnoslo estando molestos.</p>
+
+<div class="brk" role="separator"></div>
+
+<p>Hoy, 11 de diciembre, hay algo que puedo decir con bastante más seguridad que el jueves en que hice aquella reserva.</p>
+<p>Cuando Karen se fue a Cúcuta, la extrañé.</p>
+<p>En esos días seguían pasándome cosas que quería contarle. También seguía tomando fotografías de mis perros sabiendo perfectamente quién iba a querer verlas. Tal vez me cueste recordar en qué tarde tomé cada una.</p>
+<p>Recuerdo perfectamente a quién quería enviársela.</p>
+<p>Y hay una fecha sobre la que conservo bastante precisión.</p>
+<p>El primero de diciembre.</p>
+<p>Once días después de aquella cena en Fiero, Karen y yo tuvimos la cita más ñoña que he tenido en toda mi vida.</p>
+<p>Fuimos a escuchar a Takaaki Kajita.<sup class="fn"><a href="#nota-8" id="ref-8">8</a></sup></p>
+<p>Hasta entonces jamás había tenido una cita para ir a ver a un premio Nobel de Física. Supongo que, de haberme pedido una descripción de mi cita ideal unos meses antes, habría tenido cierta prudencia al formular semejante expectativa.</p>
+<p>Me alegra no haber tenido que formularla.</p>
+<p>Ahí estaba con mi novia, escuchando hablar de neutrinos.</p>
+<p>En Fiero, Karen me había contado que un profesor japonés había leído parte de su tesis. Once días después estábamos juntos escuchando a otro profesor japonés hablar de partículas que podían cambiar de sabor.<sup class="fn"><a href="#nota-9" id="ref-9">9</a></sup></p>
+<p>Si hubiera intentado organizar semejante continuidad narrativa con anticipación, probablemente todavía estaría buscando restaurante.</p>
+<p class="big">Fue en esa cita cuando decidí que yo iba a ser Sheldon y ella iba a ser mi Amy Farrah Fowler.<sup class="fn"><a href="#nota-10" id="ref-10">10</a></sup></p>
+<p>Debo precisar que la designación fue mía. Lo que hicimos juntos, y lo que todavía hoy me conmueve de aquella cita, fue algo mucho más sencillo. Fuimos a escuchar a alguien hablar de una de las cosas que más curiosidad me producen en el mundo. Y cada vez que recuerde haber escuchado a Kajita, voy a recordar también con quién fui.</p>
+<p>Mientras escribo estas líneas, hay neutrinos atravesándome el corazón.<sup class="fn"><a href="#nota-11" id="ref-11">11</a></sup> Es bastante probable que también estén atravesando el de Karen, aunque tendría serias dificultades para convencerla de que esto constituye, por sí solo, un acontecimiento romántico.</p>
+<p>Desde el punto de vista de un neutrino, habría dado prácticamente lo mismo atravesarme el hígado.</p>
+<p>A mí, en cambio, sí me importaba que fuera ella.</p>
+<p>Por aquellos días ya sabía que quería a Karen. También sabía que, si alguien me preguntaba qué éramos, yo quería poder decir que era mi novia.</p>
+<p>Había una persona con la que todavía tenía pendiente discutir ese detalle.</p>
+<p class="name">Karen.</p>
+
+<p class="fin" role="separator" aria-hidden="true"></p>
+</main>
+
+<div class="after" lang="es">
+<section class="clock novios" aria-label="Tiempo de novios">
+  <p class="k">Novios</p>
+  <p class="sub">Desde la noche del viernes 20 de noviembre de 2026, en Fiero</p>
+  <div class="cells" role="timer" aria-live="off">
+    <div class="cell"><b id="n-y">0</b><small>años</small></div>
+    <div class="cell"><b id="n-m">0</b><small>meses</small></div>
+    <div class="cell"><b id="n-d">0</b><small>días</small></div>
+    <div class="cell"><b id="n-h">00</b><small>horas</small></div>
+    <div class="cell"><b id="n-n">00</b><small>min</small></div>
+    <div class="cell"><b id="n-s">00</b><small>seg</small></div>
+  </div>
+  <div class="meter" aria-hidden="true"><i id="n-bar"></i></div>
+  <p class="foot">Camino al <span id="n-next">primer</span> aniversario: <b id="n-p">0,00</b>&nbsp;%.</p>
+</section>
+<details class="notes" id="notas">
+  <summary><span>Notas</span><b>11</b></summary>
+  <ol>
+    <li id="nota-1">En física de partículas, el «sabor» es simplemente el nombre de cada tipo de partícula; no tiene nada que ver con el gusto. El término se adoptó a comienzos de los años setenta y, según se cuenta, nació de una conversación frente a una heladería.<a class="back" href="#ref-1" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-2">La portada intenta ser fiel a los números: del Sol llegan a la Tierra unos 65.000 millones de neutrinos por centímetro cuadrado cada segundo. Para la silueta de una persona, son del orden de 300 billones por segundo, día y noche, porque también atraviesan el planeta entero. El contador usa esa cifra.<a class="back" href="#ref-2" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-3">Kajita, desde el detector Super-Kamiokande, en Japón, y McDonald, desde el Observatorio de Neutrinos de Sudbury, en Canadá, demostraron que los neutrinos cambian de sabor mientras viajan. Eso significa que tienen masa, algo que el modelo estándar de la física de partículas no preveía.<a class="back" href="#ref-3" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-4">El neutrino electrónico se detectó por primera vez en 1956; el muónico, en 1962; y el tauónico, apenas en 2000, en el Fermilab, cerca de Chicago.<a class="back" href="#ref-4" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-5">En Colombia, buena parte de los festivos se trasladan al lunes siguiente por la Ley Emiliani, de 1983. De ahí la abundancia de puentes, y de asados.<a class="back" href="#ref-5" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-6">Rockstar Games fijó su lanzamiento para el 19 de noviembre de 2026, después de dos aplazamientos. La entrega anterior de la saga, <i>Grand Theft Auto V</i>, había salido en 2013: trece años de espera explican bastante bien la cantidad de veces que lo mencioné.<a class="back" href="#ref-6" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-7">Discoteca de Bogotá, en Chapinero, considerada una de las más grandes de América Latina, con varias pistas y ambientes musicales.<a class="back" href="#ref-7" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-8">Takaaki Kajita (Higashimatsuyama, 1959), profesor de la Universidad de Tokio. Super-Kamiokande, el detector con el que trabajó, es un tanque de 50.000 toneladas de agua ultrapura a un kilómetro bajo tierra, dentro de una mina en Japón.<a class="back" href="#ref-8" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-9">Si un neutrino nace con un sabor, al cabo de cierta distancia puede detectarse con otro. Esa oscilación solo es posible si los neutrinos tienen masa, aunque sea diminuta.<a class="back" href="#ref-9" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-10">Sheldon Cooper y Amy Farrah Fowler, de <i>The Big Bang Theory</i> (2007–2019). En la última temporada ganan juntos el Premio Nobel de Física. Mayim Bialik, la actriz que interpreta a Amy, es doctora en neurociencia en la vida real.<a class="back" href="#ref-10" aria-label="Volver al texto">↩</a></li>
+    <li id="nota-11">Los neutrinos casi nunca interactúan con la materia. Un muro de plomo de un año luz de espesor detendría apenas a una fracción de ellos. Para un neutrino, un corazón y un hígado son exactamente el mismo espacio vacío.<a class="back" href="#ref-11" aria-label="Volver al texto">↩</a></li>
+  </ol>
+</details>
+
+<nav class="pager" aria-label="Capítulos">
+  <a class="prev" href="capitulo-5.html"><small>← Anterior</small><b>V · El principio de correspondencia</b></a>
+  <span class="lock next" aria-disabled="true"><small>Siguiente</small><b>VII · Próximamente</b></span>
+</nav>
+</div>
+
+<footer class="colophon">
+  <p>Escrito por Roblic Awen</p>
+  <p class="yr">2026 · 2027</p>
+</footer>
+
+<div class="tools" role="group" aria-label="Tamaño del texto">
+  <button type="button" id="dec" aria-label="Reducir texto">A−</button>
+  <button type="button" id="inc" aria-label="Aumentar texto">A+</button>
+</div>
+
+<script src="libro.js?v=20261211e"></script>
+<script src="capitulo-6.js?v=20261211e"></script>
+</body>
+</html>

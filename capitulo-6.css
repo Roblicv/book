@@ -1,0 +1,51 @@
+/* Capítulo VI: neutrinos que atraviesan a una persona */
+:root { --nu1: #E8702A; --nu2: #8A3B22; --nu3: #D9A441; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --nu2: #D98A66; --nu3: #E9C176; } }
+:root[data-theme="dark"] { --nu2: #D98A66; --nu3: #E9C176; }
+.neutrinos { margin: 1.6rem auto 0; max-width: 24rem; }
+.nu-stage { position: relative; aspect-ratio: 360 / 220; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.nu-stage svg, .nu-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.p-line { fill: none; stroke: var(--ink); stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; opacity: .86; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .p-line { filter: drop-shadow(0 0 3px color-mix(in srgb, var(--ink) 55%, transparent)); opacity: .95; } }
+:root[data-theme="dark"] .p-line { filter: drop-shadow(0 0 3px color-mix(in srgb, var(--ink) 55%, transparent)); opacity: .95; }
+.p-heart { fill: none; stroke: var(--hot); stroke-width: 3.2; stroke-linejoin: round; filter: drop-shadow(0 0 2px color-mix(in srgb, var(--hot) 45%, transparent)); transform-box: fill-box; transform-origin: center; animation: beat 1.2s ease-in-out infinite; cursor: pointer; }
+.p-heart.fast { animation: beat-fast .42s ease-in-out infinite; }
+@keyframes beat { 0%, 40%, 100% { transform: scale(1); } 12% { transform: scale(1.22); } 26% { transform: scale(1.08); } }
+@keyframes beat-fast { 0%, 100% { transform: scale(1.05); } 35% { transform: scale(1.45); } 60% { transform: scale(1.15); } }
+.neutrinos figcaption { margin: .5rem 0 0; text-align: center; font-style: italic; color: var(--muted); font-size: .9rem; min-height: 1.6em; font-variant-numeric: tabular-nums; }
+.neutrinos figcaption sup.fn { font-style: normal; }
+
+/* El párrafo de Sheldon y Amy, grande y en naranja */
+.book p.big {
+  text-indent: 0; text-align: center; margin: 2.4rem auto; max-width: 28rem;
+  font-family: var(--display); font-weight: 500; font-size: clamp(1.55rem, 5.6vw, 2.1rem); line-height: 1.25;
+  color: var(--hot);
+}
+.book p.big + p { text-indent: 0; }
+@media (prefers-reduced-motion: reduce) { .p-heart, .p-heart.fast { animation: none; } }
+
+/* Reloj de novios: igual al contador del capítulo I, pero contando hacia adelante y en naranja */
+.novios .cell b { color: var(--hot); }
+.novios .meter i { background: var(--hot); }
+.novios .k { color: var(--hot) !important; }
+
+/* La última palabra del capítulo */
+.book p.name {
+  text-indent: 0; text-align: center; margin: 2rem 0 0;
+  font-family: var(--display); font-weight: 500; font-size: clamp(2.2rem, 9vw, 3rem); line-height: 1; color: var(--hot);
+}
+
+/* Un neutrino gigante cruza el párrafo de Sheldon y Amy */
+html, body { overflow-x: clip; }
+.book p.big { position: relative; cursor: pointer; }
+.giant {
+  position: absolute; left: 0; top: 0; width: 3.2rem; height: 3.2rem; margin: -1.6rem 0 0 -1.6rem; border-radius: 50%;
+  pointer-events: none; opacity: 0; z-index: 1; mix-blend-mode: multiply;
+  background: radial-gradient(circle at 40% 40%, var(--nu3), var(--nu1) 55%, transparent 72%);
+}
+.giant::after {
+  content: ""; position: absolute; top: 50%; right: 55%; width: 9rem; height: 2px; transform: translateY(-50%);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--nu1) 55%, transparent));
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .giant { mix-blend-mode: screen; } }
+:root[data-theme="dark"] .giant { mix-blend-mode: screen; }

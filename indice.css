@@ -53,14 +53,35 @@
 .anim.ready .index ol { border-bottom-color: var(--rule); }
 
 /* Música de la portada: botón discreto para pausar o reanudar */
-.sound {
+.player {
   position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 5;
+  display: flex; align-items: center; gap: .4rem; transition: opacity .6s ease;
+}
+.sound, .why {
   display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .8rem; border-radius: 999px;
   border: 1px solid var(--rule); background: color-mix(in srgb, var(--paper) 88%, transparent); color: var(--muted);
   font-family: var(--display); font-weight: 600; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase;
   cursor: pointer; -webkit-tap-highlight-color: transparent; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-  transition: color .2s ease, border-color .2s ease, opacity .6s ease;
+  transition: color .2s ease, border-color .2s ease;
 }
+.why { padding: .5rem .65rem; color: var(--hot); }
+.why svg { width: 1.35rem; height: .8rem; display: block; overflow: visible; }
+.why circle { fill: none; stroke: currentColor; stroke-width: 1.4; }
+.why:hover, .why:focus-visible, .player.show .why { border-color: var(--hot); outline: none; }
+.bubble {
+  position: absolute; right: 0; bottom: calc(100% + .6rem); width: min(18.5rem, calc(100vw - 2rem));
+  padding: .9rem 1rem; border: 1px solid var(--rule); border-radius: 10px; background: var(--paper);
+  box-shadow: 0 10px 28px -16px rgba(0,0,0,.45);
+  opacity: 0; transform: translateY(6px); pointer-events: none; transition: opacity .25s ease, transform .25s ease;
+}
+.bubble::after {
+  content: ""; position: absolute; bottom: -6px; right: calc(var(--tip, 10.5rem)); width: 10px; height: 10px;
+  background: var(--paper); border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); transform: rotate(45deg);
+}
+.player.show .bubble { opacity: 1; transform: none; pointer-events: auto; }
+.bubble p { margin: 0; font-style: italic; font-size: .92rem; line-height: 1.5; color: var(--ink); text-align: left; }
+.bubble p + p { margin-top: .55rem; }
+.bubble .b-t { font-style: normal; font-family: var(--display); font-weight: 600; font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--hot); margin-bottom: .45rem; }
 .sound:hover, .sound:focus-visible { color: var(--rust); border-color: var(--rust); outline: none; }
 .sound .eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 11px; }
 .sound .eq i { display: block; width: 2px; height: 3px; background: currentColor; border-radius: 1px; }
@@ -69,12 +90,10 @@
 .sound.on .eq i:nth-child(2) { animation-delay: -.4s; }
 .sound.on .eq i:nth-child(3) { animation-delay: -.8s; }
 @keyframes eq { 0%, 100% { height: 3px; } 50% { height: 11px; } }
-.anim .sound { opacity: 0; }
-.anim.ready .sound { opacity: 1; transition-delay: 1.8s; }
+.anim .player { opacity: 0; }
+.anim.ready .player { opacity: 1; transition-delay: 1.8s; }
 @media (prefers-reduced-motion: reduce) { .sound.on .eq i { animation: none; height: 8px; } }
 
-/* Gotas de luz de la música: detrás de todo, sin interferir con los clics */
-.drops { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
 .colophon { position: relative; z-index: 1; }
 
 /* Título de la canción que se desplaza dentro del botón, como en las aplicaciones de música */
@@ -83,9 +102,8 @@
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
           mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
 }
-.sound .mq { display: inline-flex; animation: marquee 16s linear infinite; animation-play-state: paused; }
+.sound .mq { display: inline-flex; animation: marquee 16s linear infinite; }
 .sound .mq span { padding-right: 2.5rem; letter-spacing: .14em; }
-.sound.on .mq { animation-play-state: running; }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .sound .mq { animation: none; } }
 
