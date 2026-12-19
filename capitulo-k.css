@@ -1,0 +1,94 @@
+/* Capítulo K · La discordancia (escrito por Karen) */
+:root { --t-young: color-mix(in srgb, var(--hot) 22%, var(--paper)); --t-pink: color-mix(in srgb, var(--rust) 14%, var(--paper));
+  --t-mid: color-mix(in srgb, var(--ink) 13%, var(--paper)); --t-old: color-mix(in srgb, var(--ink) 6%, var(--paper)); }
+.opener .byline { margin: .5rem 0 0; font-family: var(--display); font-weight: 600; font-size: .74rem; letter-spacing: .24em; text-transform: uppercase; color: var(--hot); }
+
+/* Portada: corte de roca que cambia entre seis tipos de discordancia */
+.strata { margin: 1.6rem auto 0; max-width: 25rem; }
+.strata svg { width: 100%; height: auto; display: block; cursor: pointer; outline: none; -webkit-tap-highlight-color: transparent; }
+.strata svg:focus-visible { outline: 2px solid var(--rust); outline-offset: 6px; border-radius: 4px; }
+.strata figcaption { margin: .7rem auto 0; max-width: 22rem; text-align: center; }
+.strata .st-n { display: block; font-family: var(--display); font-weight: 600; font-size: .8rem; letter-spacing: .24em; text-transform: uppercase; color: var(--hot); }
+.strata .st-d { display: block; margin-top: .35rem; font-style: italic; color: var(--ink); font-size: .95rem; line-height: 1.45; min-height: 2.9em; transition: opacity .3s ease; }
+.strata .st-c { display: block; margin-top: .35rem; font-family: var(--display); font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.st-pat { fill: none; stroke: var(--ink); stroke-width: .8; opacity: .55; }
+.st-patf { fill: var(--ink); opacity: .55; }
+.st-band-line { stroke: var(--ink); stroke-width: .9; opacity: .6; }
+.st-box { fill: none; stroke: var(--ink); stroke-width: 1.3; opacity: .85; }
+.st-u { fill: none; stroke: var(--hot); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+.st-u.dash { stroke-dasharray: 5 4; stroke-linecap: butt; }
+.st-peb { fill: var(--ink); opacity: .6; }
+.st-cryst { fill: var(--t-old); }
+
+/* Títulos de sección y subtítulos */
+.book h2.sec { margin: 0 0 1.6rem; text-align: center; font-family: var(--display); font-weight: 500; font-size: 1.45rem; letter-spacing: .02em; }
+.book h2.sec .sn { display: block; font-size: .8rem; font-weight: 600; letter-spacing: .26em; color: var(--rust); margin-bottom: .25rem; }
+.book .brk + h2.sec { margin-top: 0; }
+.book h2.sec + p, .book h3.sub + p { text-indent: 0; }
+.book h3.sub { margin: 2.2rem 0 1rem; text-align: center; font-family: var(--display); font-style: italic; font-weight: 500; font-size: 1.18rem; color: var(--rust); }
+
+/* Epígrafe */
+.opener .epi { margin: 2.2rem auto 0; max-width: 24rem; text-align: center; cursor: default; outline: none; -webkit-tap-highlight-color: transparent; }
+.opener .epi p { margin: 0; font-style: italic; font-size: 1.18rem; line-height: 1.5; color: var(--ink); }
+.opener .epi footer { margin-top: .5rem; font-family: var(--display); font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+
+/* Destacados */
+.book p.big { text-indent: 0; text-align: center; margin: 2.2rem auto; font-family: var(--display); font-weight: 500; font-size: clamp(2.6rem, 11vw, 3.6rem); line-height: 1; color: var(--hot); }
+.book p.big + p { text-indent: 0; }
+.book p.quote { text-indent: 0; text-align: center; font-style: italic; margin: 1.8rem auto; max-width: 26rem; font-size: 1.15em; line-height: 1.5; color: var(--hot); }
+
+/* Ilustraciones de Karen */
+.kfig { margin: 1.8rem auto 2rem; max-width: 26rem; }
+.kfig-art svg { width: 100%; height: auto; display: block; overflow: visible; }
+.kfig figcaption { margin-top: .6rem; text-align: center; font-style: italic; color: var(--muted); font-size: .9rem; line-height: 1.45; }
+.kf-young { fill: var(--t-young); } .kf-pink { fill: var(--t-pink); } .kf-mid { fill: var(--t-mid); } .kf-old { fill: var(--t-old); }
+.kf-edge { fill: none; stroke: var(--ink); stroke-width: 1; opacity: .55; }
+.kf-in { stroke: var(--ink); stroke-width: .8; opacity: .35; fill: none; }
+.kf-u { fill: none; stroke: var(--hot); stroke-width: 2.2; stroke-linecap: round; }
+.kf-ud { fill: none; stroke: var(--hot); stroke-width: 1.8; stroke-dasharray: 5 4; }
+.kf-gone { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 3.5; }
+.kf-lab { font-family: var(--display); font-size: 11px; fill: var(--ink); }
+.kf-lab.m { fill: var(--muted); } .kf-lab.h { fill: var(--hot); font-weight: 600; }
+.kf-head { font-family: var(--display); font-size: 9.5px; letter-spacing: .16em; text-transform: uppercase; fill: var(--muted); }
+.kfig-step { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.kfig-step .stp { transition: opacity .55s ease, transform .7s cubic-bezier(.3,.7,.2,1); }
+.kfig-step .stp:not(.on) { opacity: 0; }
+.kf-steplab { display: block; text-align: center; margin-top: .4rem; font-family: var(--display); font-size: .86rem; color: var(--ink); min-height: 1.4em; }
+.kf-dots { display: flex; justify-content: center; gap: .45rem; margin-top: .35rem; }
+.kf-dots i { width: .42rem; height: .42rem; border-radius: 50%; border: 1px solid var(--hot); }
+.kf-dots i.on { background: var(--hot); }
+
+/* Descripción de afloramiento: ficha de libreta de campo */
+.book .outcrop { margin: 2.4rem 0 1rem; padding: 1.3rem 1.3rem 1.1rem; border: 1px solid var(--rule); border-left: 3px solid var(--hot); background: color-mix(in srgb, var(--ink) 3%, var(--paper)); }
+.book .outcrop .oc-k { text-indent: 0; margin: 0 0 1rem; font-family: var(--display); font-weight: 600; font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; color: var(--hot); }
+.book .outcrop dl { margin: 0; }
+.book .outcrop .row { margin: 0 0 .75rem; }
+.book .outcrop dt { font-family: var(--display); font-weight: 600; font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.book .outcrop dd { margin: .15rem 0 0; line-height: 1.5; }
+
+/* Compromiso Nobel, con barras como las del capítulo I */
+.book .nobelk { margin: 2.6rem 0 0; text-align: center; }
+.book .nobelk .k { text-indent: 0; }
+.nk-row { display: flex; justify-content: space-between; align-items: baseline; margin-top: 1rem; font-size: .9rem; color: var(--muted); }
+.nk-v { font-family: var(--display); font-size: 1.2rem; color: var(--hot); font-variant-numeric: tabular-nums; }
+.nobelk .meter { margin: .4rem 0 0; }
+.nobelk .meter i.full { background: var(--hot); }
+.book .nobelk + p.fin, .book p.fin { margin-top: 2.6rem; }
+.opener .epi p { hyphens: manual; -webkit-hyphens: manual; }
+
+/* Compuerta: primero la cita; al tocarla aparecen la ilustración y el capítulo */
+.epi-hint { display: none; margin-top: 1.4rem; font-family: var(--display); font-weight: 600; font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; color: var(--hot); }
+.k-gate .epi { cursor: pointer; }
+.k-gate .epi:focus-visible { outline: 2px solid var(--rust); outline-offset: 10px; border-radius: 4px; }
+.k-gate .epi-hint { display: block; animation: kpulse 2.4s ease-in-out infinite; }
+@keyframes kpulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+.k-gate .strata, .k-gate main.book, .k-gate .after, .k-gate .colophon, .k-gate .tools { display: none; }
+.k-gate .opener { min-height: 78vh; }
+.k-open .strata { animation: krise 1.1s cubic-bezier(.3,.7,.2,1) both; }
+.k-open main.book, .k-open .after, .k-open .colophon { animation: krise 1.1s cubic-bezier(.3,.7,.2,1) .55s both; }
+@keyframes krise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .k-gate .epi-hint, .k-open .strata, .k-open main.book, .k-open .after, .k-open .colophon { animation: none; } }
+/* Al tocar la cita, se desvanece y desaparece; queda el encabezado y entra la ilustración */
+.k-leaving .epi { transition: opacity .5s ease, transform .5s ease; opacity: 0; transform: translateY(-8px); }
+.k-open .epi { display: none; }
+.k-open .strata { margin-top: 2rem; }
