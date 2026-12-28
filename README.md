@@ -29,3 +29,12 @@ Libro en formato web. Todos los archivos van juntos en la raíz del repositorio.
 
 ## Agregar un capítulo nuevo
 Se copia el último capítulo, se cambia el texto y se enlaza desde `index.html` quitando el bloqueo de la fila correspondiente.
+
+
+## Fotografías del museo
+
+Las diez fotos de la colección están en `fotos/`. El orden, los títulos en japonés y español, la fecha opcional, la nota y el texto alternativo se editan en `recuerdos.mjs`. Las fechas y las notas se dejaron vacías; los títulos son provisionales.
+
+Los marcos se adaptan a las proporciones de cada imagen y muestran la foto completa. El encuadre se ajusta al ancho de la pantalla; se conservan el recorrido por la madera y la parada del patio. Las texturas se cargan con un máximo de dos descargas simultáneas y la foto seleccionada tiene prioridad. Las imágenes de esta copia son JPEG sRGB, con un máximo de 1600 píxeles en el lado largo, sin los metadatos privados de la fototeca.
+
+Vista local: `http://localhost:8765/jardin.html`. Una foto concreta puede abrirse con `#recuerdo-1` hasta `#recuerdo-10`; el patio, con `#bosque`. La iluminación utiliza la hora real del dispositivo.
